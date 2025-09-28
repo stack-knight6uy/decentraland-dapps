@@ -20,7 +20,7 @@
     "@wert-io/widget-initializer": "^6.8.0",
     "axios": "^0.21.1",
     "date-fns": "^1.29.0",
-    "dcl-catalyst-client": "^21.1.0",
+    "dcl-catalyst-client": "^21.8.1",
     "decentraland-connect": "^9.1.0",
     "decentraland-crypto-fetch": "^2.0.1",
     "decentraland-transactions": "^2.22.0",
